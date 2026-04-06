@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: light;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-mist text-ink antialiased;
+    background-image:
+      radial-gradient(circle at top left, rgba(249, 115, 96, 0.16), transparent 28%),
+      radial-gradient(circle at top right, rgba(15, 118, 110, 0.14), transparent 22%),
+      linear-gradient(180deg, #fffdf8 0%, #f6f3eb 100%);
+  }
+
+  ::selection {
+    @apply bg-coral/20 text-ink;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply rounded-4xl border border-white/70 bg-white/80 shadow-panel backdrop-blur;
+  }
+
+  .field {
+    @apply w-full rounded-2xl border border-ink/10 bg-white px-4 py-3 text-sm text-ink outline-none transition focus:border-ocean focus:ring-2 focus:ring-ocean/20;
+  }
+
+  .button-primary {
+    @apply inline-flex items-center justify-center rounded-2xl bg-ink px-4 py-3 text-sm font-medium text-white transition hover:bg-pine disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .button-secondary {
+    @apply inline-flex items-center justify-center rounded-2xl border border-ink/10 bg-white px-4 py-3 text-sm font-medium text-ink transition hover:border-ocean/30 hover:text-ocean;
+  }
+}
+

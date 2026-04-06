@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: comuneo-recursive-todo
+    env: docker
+    plan: free
+    autoDeploy: true
+
